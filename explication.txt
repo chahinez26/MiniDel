@@ -1,0 +1,10 @@
+%option noyywrap :
+ Cette directive indique à Flex de ne pas générer la fonction yywrap(). Par défaut, Flex appelle yywrap() lorsqu'il atteint la fin de l'entrée. Si vous ne fournissez pas votre propre définition de yywrap(), Flex la génère automatiquement.
+Usage : Utilisez noyywrap si vous souhaitez gérer vous-même la fin de l'entrée ou si vous ne voulez pas que Flex génère cette fonction, ce qui peut être utile pour éviter des avertissements de lien lors de la compilation.
+
+%option yylineno :
+Active la variable globale yylineno qui suit le numéro de ligne actuel dans l'entrée.
+
+strchr : cherche le caractère . dans yytext. Si trouvé, retourne un pointeur vers sa position. Sinon, retourne NULL.
+
+atoi : convertit la partie entière du réel (avant le point) en entier.

@@ -1,0 +1,11 @@
+PROGRiM 
+VAR {
+    INT X, Y;
+    FLOAT Z[2];
+    INT A[-2];
+    CONST PI = 3.14;
+}
+BEGIN
+    X = 10;
+    Y = -20;
+END.

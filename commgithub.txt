@@ -1,0 +1,8 @@
+git pull origin main  # Récupérer et fusionner les modifications distantes
+# Résoudre les conflits si nécessaire
+git add .             # Ajouter les fichiers résolus
+git commit -m "c'est modifie "  # Commit après fusion
+git push origin main  # Pousser vos changements vers GitHub
+
+
+
